@@ -1,4 +1,4 @@
-# Hi, I'm Tomas Paulauskas
+# Hi, I'm Tomas
 
 AI builder and founder focused on personal AI infrastructure,
 agent workflows, and decentralized inference.
